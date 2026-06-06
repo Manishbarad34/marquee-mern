@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+
+<style>
+
+.container{
+
+    width:90%;
+    min-height:600px;
+
+    display:grid;
+
+    grid-template-columns:
+    minmax(150px,200px)
+    repeat(auto-fit,minmax(150px,1fr));
+
+    grid-template-rows:
+    minmax(70px,auto)
+    minmax(100px,auto)
+    minmax(220px,1fr)
+    minmax(120px,auto);
+
+    grid-template-areas:
+
+    "sidebar nav nav nav"
+    "sidebar users revenue orders"
+    "sidebar chart chart table"
+    "sidebar widget1 widget2 widget3";
+
+    gap:10px;
+    background:rgb(38, 22, 53);
+    border:5px solid black;
+}
+
+.box{
+
+    border:2px solid white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column; 
+
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.sidebar{
+    grid-area:sidebar;
+    background:blue;
+}
+
+.nav{
+    grid-area:nav;
+    background:teal;
+}
+
+.users{
+    grid-area:users;
+    background:deepskyblue;
+}
+
+.revenue{
+    grid-area:revenue;
+    background:green;
+}
+
+.orders{
+    grid-area:orders;
+    background:orange;
+}
+
+.chart{
+    grid-area:chart;
+    background:purple;
+}
+
+.table{
+    grid-area:table;
+    background:hotpink;
+}
+
+.widget1{
+    grid-area:widget1;
+    background:dodgerblue;
+}
+
+.widget2{
+    grid-area:widget2;
+    background:skyblue;
+}
+
+.widget3{
+    grid-area:widget3;
+    background:cyan;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="box sidebar">
+Sidebar
+</div>
+
+<div class="box nav">
+Top Navigation
+</div>
+
+<div class="box users">
+Users
+12,450
+</div>
+
+<div class="box revenue">
+Revenue
+$24,800
+</div>
+
+<div class="box orders">
+Orders
+1,234
+</div>
+
+<div class="box chart">
+Chart
+(span 2)
+</div>
+
+<div class="box table">
+Table
+</div>
+
+<div class="box widget1">
+Widget 1
+</div>
+
+<div class="box widget2">
+Widget 2
+</div>
+
+<div class="box widget3">
+Widget 3
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>document</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.container{
+    height:100vh;
+    display:grid;
+    grid-template-columns:200px 1fr 200px;
+    grid-template-rows:1fr 1fr 1fr;
+    gap:0;
+    padding:20px;
+}
+
+.box{
+    position:relative;
+    border:2px solid black;
+    display:flex;
+}
+
+.small{
+    width:50px;
+    height:50px;
+    background:red;
+}
+
+.b1{
+    justify-content:flex-end;
+    align-items:flex-end;
+}
+
+.b2{
+    justify-content:center;
+    align-items:center;
+}
+
+.b3{
+    justify-content:flex-end;
+    align-items:flex-start;
+}
+
+.b4{
+    justify-content:flex-start;
+    align-items:center;
+}
+
+.b5{
+    justify-content:flex-end;
+    align-items:center;
+}
+
+.b6{
+    justify-content:flex-start;
+    align-items:center;
+}
+
+.b7{
+    justify-content:flex-start;
+    align-items:flex-end;
+}
+
+.b8{
+    justify-content:center;
+    align-items:flex-start;
+}
+
+.b9{
+    justify-content:flex-end;
+    align-items:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="box b1">
+        <div class="small"></div>
+    </div>
+
+    <div class="box b2">
+        <div class="small"></div>
+    </div>
+
+    <div class="box b3">
+        <div class="small"></div>
+    </div>
+
+    <div class="box b4">
+        <div class="small"></div>
+    </div>
+
+    <div class="box b5">
+        <div class="small"></div>
+    </div>
+
+    <div class="box b6">
+        <div class="small"></div>
+    </div>
+
+    <div class="box b7">
+        <div class="small"></div>
+    </div>
+
+    <div class="box b8">
+        <div class="small"></div>
+    </div>
+
+    <div class="box b9">
+        <div class="small"></div>
+    </div>
+
+</div>
+
+</body>
+</html>
